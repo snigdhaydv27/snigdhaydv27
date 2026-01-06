@@ -20,7 +20,7 @@
 - ♑ I am creatively curious and a self-learner, always exploring new technologies.  
 - 📓 I'm a Computer Science student.  
 - 👨🏻‍💻 I have built projects like **ZenG (Movie & TV Discovery Platform)**, **Coder**, **Chat & Video Calling App**, **News App**, and more.  
-- 🌱 I’m currently focusing on **MERN & Next.js development**, and also learning **Machine Learning**.  
+- 🌱 I’m a **NEXTjS/MERN Stack developer** currently focusing on **Machine Learning**.  
 - 💬 I’m looking forward to contributing to **Open Source Projects**.  
 - ⭐ Show some love by giving stars to my repositories — it might just make my day 😄.  
 
@@ -61,7 +61,7 @@
 
 ---
 
-<h2>📈 My GitHub Stats</h2>
+<!-- <h2>📈 My GitHub Stats</h2>
 <details> 
   <summary><b>💻 Profile Stats</b></summary>
   <br>
@@ -78,7 +78,7 @@
   <p align="center">
   <img alt="oHTGo's GitHub Contribution" src="https://github.com/oHTGo/oHTGo/blob/snake/snake.svg"/>
   </p>
-</details>
+</details> -->
 
 ---
 
