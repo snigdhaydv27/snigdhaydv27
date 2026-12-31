@@ -1,6 +1,6 @@
 # Snigdha Kumar
 
-**Full-stack developer** · [Portfolio](https://porfolio-pink-nine.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/snigdha-kumar-90445b298/)
+**Full-stack developer** · [Portfolio](https://snigdha-portfolio-psi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/snigdha-kumar-90445b298/)
 
 I'm pursuing a dual B.Tech and M.Tech in Computer Science and Engineering at NIT Patna. I build full-stack web apps and explore how language models can help developers understand unfamiliar code.
 
