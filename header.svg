@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="218" viewBox="0 0 1100 218" role="img" aria-label="Snigdha Kumar — Full-stack developer">
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".3">
+      <stop stop-color="#101a32"/><stop offset=".65" stop-color="#102543"/><stop offset="1" stop-color="#103b4e"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.5" fill="#98dce6" opacity=".26"/>
+    </pattern>
+    <clipPath id="edge"><rect width="1100" height="218" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="1100" height="218" fill="url(#bg)"/>
+    <rect x="592" width="508" height="218" fill="url(#dots)"/>
+    <g fill="none" stroke-width="4" stroke-linecap="round">
+      <path stroke="#6487ef" d="M684 108H768Q792 108 816 84L840 60Q864 36 888 36H1110"/>
+      <path stroke="#50deca" d="M636 108H1110"/>
+      <path stroke="#94afff" d="M744 108Q768 108 792 132L816 156Q840 180 864 180H936Q960 180 984 156L1008 132Q1032 108 1056 108"/>
+      <g fill="#112841">
+        <g stroke="#50deca"><circle cx="684" cy="108" r="11"/><circle cx="924" cy="108" r="11"/><circle cx="1056" cy="108" r="11"/></g>
+        <g stroke="#809fff"><circle cx="888" cy="36" r="11"/><circle cx="1032" cy="36" r="11"/><circle cx="888" cy="180" r="11"/></g>
+      </g>
+    </g>
+    <circle cx="924" cy="108" r="24" fill="#50deca" opacity=".16"/>
+    <circle cx="924" cy="108" r="7" fill="#50deca"/>
+    <text x="49" y="107" font-family="Arial, sans-serif" font-weight="700" font-size="72" letter-spacing="-2" fill="#f7fbff">Snigdha Kumar</text>
+    <text x="53" y="165" font-family="Consolas, monospace" font-size="32" fill="#71e4d4">Full-stack developer</text>
+  </g>
+</svg>
